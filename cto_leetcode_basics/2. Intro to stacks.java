@@ -3,6 +3,7 @@
 /* 
 
 implementation of stack methods using ArrayList
+
 class MyStack 
 {
     List<Integer> list;
@@ -67,6 +68,7 @@ class Main
 
 
 // stack in Java
+
 import java.util.Stack;
 
 class Main {
