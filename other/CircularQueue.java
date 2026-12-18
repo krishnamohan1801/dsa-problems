@@ -1,3 +1,4 @@
+package other;
 class MyCircularQueue {
     int[] arr;
     int count;

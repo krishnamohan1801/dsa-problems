@@ -1,3 +1,4 @@
+package other;
 class ListNode {
     int val;
     ListNode next;
