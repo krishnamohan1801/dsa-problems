@@ -6,7 +6,11 @@ class Palindrome {
 
         while ( i < j )
         {
-            if (s.charAt(i) != s.charAt(j) ) System.out.println("not palindrome");
+            if (s.charAt(i) != s.charAt(j) ) 
+            {
+                System.out.println("not palindrome");
+            }
+
             i++ ;
             j-- ;
         }
@@ -20,9 +24,9 @@ class Palindrome {
 */
 
 
---------------------------------------------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------------------------------------------
 // Palindrome using char array
-
+/*
 class Solution 
 {
     public boolean isPalindrome(String s) 
@@ -33,9 +37,11 @@ class Solution
         int i = 0;
         int j = arr.length - 1;
 
-        while (i < j) {
+        while (i < j) 
+        {
 
-            if (arr[i] != arr[j]) {
+            if (arr[i] != arr[j]) 
+            {
                 return false;
             }
 
@@ -46,6 +52,8 @@ class Solution
         return true;
     }
 }
+
+*/
 
 
 /*
