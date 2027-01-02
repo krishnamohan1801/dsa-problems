@@ -31,7 +31,6 @@ class Solution
 {
     public boolean isPalindrome(String s) 
     {
-
         char[] arr = s.toCharArray();
 
         int i = 0;
@@ -64,5 +63,5 @@ arr.length;                    // Array length
 arr[i];                      // Access character
 
 - Time: O(n)
-- Auxiliary Space: O(n) for the character array.
+- Space: O(n) for the character array.
 */
